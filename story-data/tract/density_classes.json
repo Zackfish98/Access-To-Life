@@ -1,0 +1,25 @@
+{
+ "source": "Access Computation/Base Data/dot_spread_settings.json (Population_Distribution.ipynb, Solid classes); colours: core.json density.scale",
+ "measure": "residents_per_acre",
+ "method": "pop_quantile",
+ "edges": [
+  0.008,
+  34.538,
+  57.191,
+  81.098,
+  102.891,
+  133.64,
+  175.0,
+  703.035
+ ],
+ "ramp": [
+  "#f7e9d6",
+  "#efbb94",
+  "#e28d4f",
+  "#b96c42",
+  "#924d35",
+  "#51373b",
+  "#131e37"
+ ],
+ "empty": "#e4e0e8"
+}

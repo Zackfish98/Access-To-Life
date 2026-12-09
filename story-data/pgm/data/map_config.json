@@ -1,0 +1,55 @@
+{
+ "run": "citywide_merged",
+ "minutes": 10,
+ "glyph_overrides": {},
+ "rows": {
+  "gap": 0.32,
+  "name": 0.55,
+  "min_slot": 0.55,
+  "lift": 1.3,
+  "ground_factor": 2.2,
+  "w_step": 0.25,
+  "box": [
+   432,
+   216
+  ],
+  "pad": [
+   0.4,
+   0.3
+  ],
+  "stack": {
+   "max_acres": 0.25,
+   "max_count": 4,
+   "max_height": 2.5,
+   "offset": 0.2,
+   "name_share": 0.4
+  }
+ },
+ "cal": {
+  "spout_every": 2.2,
+  "spout_min": 3,
+  "spout_max": 8,
+  "spout_above": 1.3,
+  "launch_per_step": 2,
+  "release_wait": 40,
+  "path_speed": 0.09
+ },
+ "map": {
+  "aspect": 2.0,
+  "cell_area": 9.234,
+  "min_width": 16
+ },
+ "bake": {
+  "world_limit": [
+   40,
+   8000,
+   4000
+  ],
+  "cal_quiet_after": 3500
+ },
+ "shared_unit": {
+  "people_per_marble": 150,
+  "marble_px": 2.5,
+  "design_S": 216
+ }
+}

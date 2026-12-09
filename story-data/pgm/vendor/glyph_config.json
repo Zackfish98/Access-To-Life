@@ -1,0 +1,147 @@
+{
+ "run": "citywide_merged",
+ "minutes": 10,
+ "thresholds": [
+  0.1,
+  0.25,
+  1,
+  5,
+  20,
+  100
+ ],
+ "amin": 0.01,
+ "amax": 3000,
+ "stages": [
+  {
+   "h": 0.05,
+   "s": 0,
+   "b": 0,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 0.1,
+   "s": 0,
+   "b": 0,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 0.196,
+   "s": 0.315,
+   "b": 0,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 0.5,
+   "s": 0.315,
+   "b": 0,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 0.827,
+   "s": 0.315,
+   "b": 0.315,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 1.0,
+   "s": 0.315,
+   "b": 0.63,
+   "r": 0,
+   "p": 0
+  },
+  {
+   "h": 1.0,
+   "s": 0.315,
+   "b": 0.95,
+   "r": 0.35,
+   "p": 0
+  }
+ ],
+ "mode": "cont",
+ "rim": "curl",
+ "order": "layers",
+ "overload": "ratio",
+ "spout": {
+  "count": 3,
+  "drop": 0.6,
+  "spread": 0.45
+ },
+ "marble": {
+  "radius": 0.05,
+  "nmax": 1500,
+  "draw_radius": 0.94,
+  "hairline": 0.006
+ },
+ "grey": "#d9d4cb",
+ "grade_weights": {
+  "A": 1,
+  "B": 0.5,
+  "C": 0,
+  "D": 0,
+  "none": 0
+ },
+ "behaviors": [
+  "recreation",
+  "play",
+  "gathering",
+  "rest"
+ ],
+ "physics": {
+  "G": 0.0004,
+  "MU": 0.35,
+  "DAMP": 0.99,
+  "CDAMP": 0.75,
+  "iterations": 3,
+  "speed_cap": 0.35,
+  "sleep_speed": 0.0003,
+  "sleep_steps": 40,
+  "spout_sweep": 0.75,
+  "spout_narrow": 0.35,
+  "side_wall": 6,
+  "slippery": true,
+  "calm_move": 0.002,
+  "calm_window": 200,
+  "settle_per_marble": 20,
+  "slippery_set": {
+   "MU": 0.1,
+   "CDAMP": 0.88,
+   "loose_sleep_steps": 150,
+   "loose_sleep_speed": 0.00012
+  }
+ },
+ "seed_base": 7,
+ "render": {
+  "size_px": 1200,
+  "stroke_px_at_800": 1.2,
+  "ink": "#100f08",
+  "fixed_viewbox": [
+   -2.475,
+   -3.4,
+   4.95,
+   4.95
+  ],
+  "sheet_columns": 8,
+  "standard_line": {
+   "half_width": 1.3,
+   "dash_px_at_800": [
+    3,
+    3
+   ],
+   "width_factor": 0.8,
+   "opacity": 0.7
+  }
+ },
+ "sqft_per_resident": 65.34,
+ "colours": [
+  "#00b577",
+  "#5b6bff",
+  "#bb30a9",
+  "#3dfecc"
+ ],
+ "colour_source": "Animation_Token/core.json behavior.color (calc_library.palette)"
+}

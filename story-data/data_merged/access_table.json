@@ -1,0 +1,369 @@
+{
+ "areas": [
+  {
+   "key": "city",
+   "label": "City"
+  },
+  {
+   "key": "man",
+   "label": "Man"
+  },
+  {
+   "key": "bk",
+   "label": "Bklyn"
+  },
+  {
+   "key": "qns",
+   "label": "Qns"
+  },
+  {
+   "key": "bx",
+   "label": "Bx"
+  },
+  {
+   "key": "si",
+   "label": "S.I"
+  }
+ ],
+ "stages": {
+  "ParksOnly": null,
+  "WalkshedBeforeCalibration": "pre",
+  "WalkshedBeforeCalibrationWParkload": "pre",
+  "WalkshedAfterCalibration": "post",
+  "WalkshedWOpenStreetsWeekendOnly": "osWeekend",
+  "WalkshedsAllWeek": "osAllWeek"
+ },
+ "values": {
+  "pre": {
+   "city": {
+    "total": 97,
+    "dTotal": 0,
+    "elig": 98,
+    "dElig": 0,
+    "non": 96,
+    "dNon": 0
+   },
+   "man": {
+    "total": 98,
+    "dTotal": 0,
+    "elig": 97,
+    "dElig": 0,
+    "non": 98,
+    "dNon": 0
+   },
+   "bk": {
+    "total": 99,
+    "dTotal": 0,
+    "elig": 98,
+    "dElig": 0,
+    "non": 99,
+    "dNon": 0
+   },
+   "qns": {
+    "total": 96,
+    "dTotal": 0,
+    "elig": 97,
+    "dElig": 0,
+    "non": 96,
+    "dNon": 0
+   },
+   "bx": {
+    "total": 96,
+    "dTotal": 0,
+    "elig": 98,
+    "dElig": 0,
+    "non": 86,
+    "dNon": 0
+   },
+   "si": {
+    "total": 95,
+    "dTotal": 0,
+    "elig": 97,
+    "dElig": 0,
+    "non": 94,
+    "dNon": 0
+   }
+  },
+  "post": {
+   "city": {
+    "total": 54,
+    "dTotal": -44,
+    "elig": 49,
+    "dElig": -50,
+    "non": 61,
+    "dNon": -37
+   },
+   "man": {
+    "total": 67,
+    "dTotal": -31,
+    "elig": 82,
+    "dElig": -16,
+    "non": 60,
+    "dNon": -38
+   },
+   "bk": {
+    "total": 43,
+    "dTotal": -57,
+    "elig": 33,
+    "dElig": -66,
+    "non": 61,
+    "dNon": -39
+   },
+   "qns": {
+    "total": 49,
+    "dTotal": -50,
+    "elig": 44,
+    "dElig": -55,
+    "non": 54,
+    "dNon": -44
+   },
+   "bx": {
+    "total": 58,
+    "dTotal": -39,
+    "elig": 58,
+    "dElig": -41,
+    "non": 61,
+    "dNon": -30
+   },
+   "si": {
+    "total": 83,
+    "dTotal": -12,
+    "elig": 82,
+    "dElig": -16,
+    "non": 84,
+    "dNon": -11
+   }
+  },
+  "osWeekend": {
+   "city": {
+    "total": 55,
+    "dTotal": -44,
+    "elig": 49,
+    "dElig": -50,
+    "non": 61,
+    "dNon": -36
+   },
+   "man": {
+    "total": 68,
+    "dTotal": -30,
+    "elig": 82,
+    "dElig": -16,
+    "non": 62,
+    "dNon": -37
+   },
+   "bk": {
+    "total": 43,
+    "dTotal": -56,
+    "elig": 33,
+    "dElig": -66,
+    "non": 61,
+    "dNon": -38
+   },
+   "qns": {
+    "total": 49,
+    "dTotal": -49,
+    "elig": 44,
+    "dElig": -54,
+    "non": 54,
+    "dNon": -44
+   },
+   "bx": {
+    "total": 60,
+    "dTotal": -38,
+    "elig": 59,
+    "dElig": -39,
+    "non": 61,
+    "dNon": -29
+   },
+   "si": {
+    "total": 83,
+    "dTotal": -12,
+    "elig": 82,
+    "dElig": -16,
+    "non": 84,
+    "dNon": -11
+   }
+  },
+  "osAllWeek": {
+   "city": {
+    "total": 54,
+    "dTotal": -44,
+    "elig": 49,
+    "dElig": -50,
+    "non": 61,
+    "dNon": -36
+   },
+   "man": {
+    "total": 68,
+    "dTotal": -30,
+    "elig": 82,
+    "dElig": -16,
+    "non": 62,
+    "dNon": -37
+   },
+   "bk": {
+    "total": 43,
+    "dTotal": -56,
+    "elig": 33,
+    "dElig": -66,
+    "non": 61,
+    "dNon": -38
+   },
+   "qns": {
+    "total": 49,
+    "dTotal": -49,
+    "elig": 45,
+    "dElig": -54,
+    "non": 54,
+    "dNon": -44
+   },
+   "bx": {
+    "total": 59,
+    "dTotal": -39,
+    "elig": 58,
+    "dElig": -40,
+    "non": 61,
+    "dNon": -29
+   },
+   "si": {
+    "total": 83,
+    "dTotal": -12,
+    "elig": 82,
+    "dElig": -16,
+    "non": 84,
+    "dNon": -11
+   }
+  }
+ },
+ "exact": {
+  "pre": {
+   "city": {
+    "total": 97.129,
+    "elig": 97.662,
+    "non": 96.453
+   },
+   "man": {
+    "total": 97.689,
+    "elig": 97.342,
+    "non": 97.859
+   },
+   "bk": {
+    "total": 98.79,
+    "elig": 98.471,
+    "non": 99.377
+   },
+   "qns": {
+    "total": 96.277,
+    "elig": 96.734,
+    "non": 95.762
+   },
+   "bx": {
+    "total": 95.557,
+    "elig": 97.682,
+    "non": 86.289
+   },
+   "si": {
+    "total": 94.892,
+    "elig": 96.797,
+    "non": 94.31
+   }
+  },
+  "post": {
+   "city": {
+    "total": 53.989,
+    "elig": 48.58,
+    "non": 60.849
+   },
+   "man": {
+    "total": 67.458,
+    "elig": 81.739,
+    "non": 60.459
+   },
+   "bk": {
+    "total": 42.767,
+    "elig": 33.026,
+    "non": 60.711
+   },
+   "qns": {
+    "total": 48.544,
+    "elig": 43.941,
+    "non": 53.725
+   },
+   "bx": {
+    "total": 58.495,
+    "elig": 57.968,
+    "non": 60.793
+   },
+   "si": {
+    "total": 83.165,
+    "elig": 81.675,
+    "non": 83.62
+   }
+  },
+  "osWeekend": {
+   "city": {
+    "total": 54.53,
+    "elig": 49.112,
+    "non": 61.4
+   },
+   "man": {
+    "total": 68.303,
+    "elig": 81.996,
+    "non": 61.592
+   },
+   "bk": {
+    "total": 43.193,
+    "elig": 33.312,
+    "non": 61.397
+   },
+   "qns": {
+    "total": 48.706,
+    "elig": 44.155,
+    "non": 53.826
+   },
+   "bx": {
+    "total": 59.698,
+    "elig": 59.375,
+    "non": 61.104
+   },
+   "si": {
+    "total": 83.169,
+    "elig": 81.693,
+    "non": 83.62
+   }
+  },
+  "osAllWeek": {
+   "city": {
+    "total": 54.441,
+    "elig": 48.988,
+    "non": 61.355
+   },
+   "man": {
+    "total": 68.361,
+    "elig": 81.946,
+    "non": 61.703
+   },
+   "bk": {
+    "total": 43.095,
+    "elig": 33.256,
+    "non": 61.221
+   },
+   "qns": {
+    "total": 49.073,
+    "elig": 44.897,
+    "non": 53.773
+   },
+   "bx": {
+    "total": 58.684,
+    "elig": 58.187,
+    "non": 60.851
+   },
+   "si": {
+    "total": 83.167,
+    "elig": 81.684,
+    "non": 83.62
+   }
+  }
+ },
+ "definition": "% of residents with access within a 10-minute walk (stats.csv pct_residents_access); change = % change from before calibration (relative), as statistics_progression.ipynb"
+}

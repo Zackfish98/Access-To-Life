@@ -1,0 +1,13 @@
+{
+ "width": 1400,
+ "height": 1388,
+ "ft_per_px": 114.55394626035189,
+ "origin": {
+  "x": 910091.1765015912,
+  "y": 275898.7517263283,
+  "corner": "top-left"
+ },
+ "crs": "EPSG:2263",
+ "units": "US feet",
+ "export_scale": 2
+}

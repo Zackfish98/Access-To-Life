@@ -1,0 +1,162 @@
+{
+ "calibration_matches_pipeline": {
+  "parks": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  },
+  "places_week": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  },
+  "places_weekend": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  }
+ },
+ "final_load_gap_per_1000sqft": {
+  "parks": 8.881784197001252e-15,
+  "places_weekend": 8.881784197001252e-15,
+  "places_all_week": 8.881784197001252e-15
+ },
+ "footprint_vs_static": {
+  "WalkshedBeforeCalibration": {
+   "static_layer": "display_full_before",
+   "pixels_static": 503420,
+   "pixels_engine": 503420,
+   "mismatched": 0
+  },
+  "WalkshedAfterCalibration": {
+   "static_layer": "display_parks",
+   "pixels_static": 349542,
+   "pixels_engine": 349549,
+   "mismatched": 9
+  },
+  "WalkshedWOpenStreetsWeekendOnly": {
+   "static_layer": "display_places_weekend",
+   "pixels_static": 351695,
+   "pixels_engine": 351702,
+   "mismatched": 9
+  }
+ },
+ "residue": {
+  "pixels": 153871,
+  "equals_stage2_minus_stage3": true,
+  "mismatched_vs_static_lost": 9
+ },
+ "residue_spot_check": [
+  {
+   "park_id": "PP-B065",
+   "name": "Ocean Parkway Malls",
+   "pixels_cut_by_calibration": 10836,
+   "in_residue": 6225,
+   "still_covered_by_another_site": 4611,
+   "consistent": true
+  },
+  {
+   "park_id": "PP-B166",
+   "name": "Belt Parkway/Shore Parkway",
+   "pixels_cut_by_calibration": 6673,
+   "in_residue": 1318,
+   "still_covered_by_another_site": 5355,
+   "consistent": true
+  },
+  {
+   "park_id": "PP-B029",
+   "name": "Eastern Parkway",
+   "pixels_cut_by_calibration": 6086,
+   "in_residue": 3089,
+   "still_covered_by_another_site": 2997,
+   "consistent": true
+  }
+ ],
+ "stages_4_5": {
+  "WalkshedWOpenStreetsWeekendOnly": {
+   "open_streets_active": 38,
+   "open_streets_with_fields": 38,
+   "plazas_active": 93,
+   "parks_reaching_further_than_stage_3": 257,
+   "top5_reach_gain": [
+    {
+     "park_id": "OSM-w468472672",
+     "name": "OSM-w468472672",
+     "stage3_ft": 1299,
+     "this_stage_ft": 3046,
+     "gain_ft": 1747
+    },
+    {
+     "park_id": "OSM-w1317270172",
+     "name": "McGraw-Hill Park",
+     "stage3_ft": 210,
+     "this_stage_ft": 1330,
+     "gain_ft": 1119
+    },
+    {
+     "park_id": "OSM-w113690621",
+     "name": "Marsh & McLennan Public Space",
+     "stage3_ft": 835,
+     "this_stage_ft": 1943,
+     "gain_ft": 1107
+    },
+    {
+     "park_id": "OSM-w458511171",
+     "name": "OSM-w458511171",
+     "stage3_ft": 278,
+     "this_stage_ft": 1298,
+     "gain_ft": 1020
+    },
+    {
+     "park_id": "PP-M093",
+     "name": "Father Duffy Square",
+     "stage3_ft": -3,
+     "this_stage_ft": 817,
+     "gain_ft": 819
+    }
+   ],
+   "parks_pulsing_on_landing": 41
+  },
+  "WalkshedsAllWeek": {
+   "open_streets_active": 24,
+   "open_streets_with_fields": 24,
+   "plazas_active": 93,
+   "parks_reaching_further_than_stage_3": 237,
+   "top5_reach_gain": [
+    {
+     "park_id": "OSM-w1317270172",
+     "name": "McGraw-Hill Park",
+     "stage3_ft": 210,
+     "this_stage_ft": 1225,
+     "gain_ft": 1015
+    },
+    {
+     "park_id": "OSM-w458511171",
+     "name": "OSM-w458511171",
+     "stage3_ft": 278,
+     "this_stage_ft": 1260,
+     "gain_ft": 982
+    },
+    {
+     "park_id": "PP-M093",
+     "name": "Father Duffy Square",
+     "stage3_ft": -3,
+     "this_stage_ft": 817,
+     "gain_ft": 819
+    },
+    {
+     "park_id": "PP-B113A",
+     "name": "Cadman Plaza Park",
+     "stage3_ft": 2442,
+     "this_stage_ft": 3221,
+     "gain_ft": 779
+    },
+    {
+     "park_id": "OSM-w802054760",
+     "name": "OSM-w802054760",
+     "stage3_ft": 2022,
+     "this_stage_ft": 2771,
+     "gain_ft": 750
+    }
+   ],
+   "parks_pulsing_on_landing": 38
+  }
+ }
+}

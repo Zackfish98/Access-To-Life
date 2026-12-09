@@ -1,0 +1,162 @@
+{
+ "calibration_matches_pipeline": {
+  "parks": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  },
+  "places_week": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  },
+  "places_weekend": {
+   "same_status": true,
+   "max_reach_gap_ft": 0.0
+  }
+ },
+ "final_load_gap_per_1000sqft": {
+  "parks": 3.552713678800501e-15,
+  "places_weekend": 3.552713678800501e-15,
+  "places_all_week": 3.552713678800501e-15
+ },
+ "footprint_vs_static": {
+  "WalkshedBeforeCalibration": {
+   "static_layer": "display_full_before",
+   "pixels_static": 485490,
+   "pixels_engine": 485490,
+   "mismatched": 0
+  },
+  "WalkshedAfterCalibration": {
+   "static_layer": "display_parks",
+   "pixels_static": 312141,
+   "pixels_engine": 312153,
+   "mismatched": 18
+  },
+  "WalkshedWOpenStreetsWeekendOnly": {
+   "static_layer": "display_places_weekend",
+   "pixels_static": 314967,
+   "pixels_engine": 314979,
+   "mismatched": 20
+  }
+ },
+ "residue": {
+  "pixels": 173337,
+  "equals_stage2_minus_stage3": true,
+  "mismatched_vs_static_lost": 18
+ },
+ "residue_spot_check": [
+  {
+   "park_id": "B065",
+   "name": "Ocean Parkway Malls",
+   "pixels_cut_by_calibration": 10836,
+   "in_residue": 6631,
+   "still_covered_by_another_site": 4205,
+   "consistent": true
+  },
+  {
+   "park_id": "B166",
+   "name": "Belt Parkway/Shore Parkway",
+   "pixels_cut_by_calibration": 6743,
+   "in_residue": 1702,
+   "still_covered_by_another_site": 5041,
+   "consistent": true
+  },
+  {
+   "park_id": "B029",
+   "name": "Eastern Parkway",
+   "pixels_cut_by_calibration": 6088,
+   "in_residue": 3311,
+   "still_covered_by_another_site": 2777,
+   "consistent": true
+  }
+ ],
+ "stages_4_5": {
+  "WalkshedWOpenStreetsWeekendOnly": {
+   "open_streets_active": 38,
+   "open_streets_with_fields": 38,
+   "plazas_active": 93,
+   "parks_reaching_further_than_stage_3": 172,
+   "top5_reach_gain": [
+    {
+     "park_id": "B551",
+     "name": "Vinegar Hill Community Garden",
+     "stage3_ft": 509,
+     "this_stage_ft": 2124,
+     "gain_ft": 1615
+    },
+    {
+     "park_id": "M021",
+     "name": "A Philip Randolph Square",
+     "stage3_ft": 1808,
+     "this_stage_ft": 3019,
+     "gain_ft": 1210
+    },
+    {
+     "park_id": "B223DG",
+     "name": "Brooklyn Heights Promenade",
+     "stage3_ft": 1727,
+     "this_stage_ft": 2680,
+     "gain_ft": 953
+    },
+    {
+     "park_id": "M093",
+     "name": "Father Duffy Square",
+     "stage3_ft": -3,
+     "this_stage_ft": 817,
+     "gain_ft": 819
+    },
+    {
+     "park_id": "M056",
+     "name": "Morningside Park",
+     "stage3_ft": 2557,
+     "this_stage_ft": 3368,
+     "gain_ft": 812
+    }
+   ],
+   "parks_pulsing_on_landing": 21
+  },
+  "WalkshedsAllWeek": {
+   "open_streets_active": 24,
+   "open_streets_with_fields": 24,
+   "plazas_active": 93,
+   "parks_reaching_further_than_stage_3": 159,
+   "top5_reach_gain": [
+    {
+     "park_id": "B551",
+     "name": "Vinegar Hill Community Garden",
+     "stage3_ft": 509,
+     "this_stage_ft": 2124,
+     "gain_ft": 1615
+    },
+    {
+     "park_id": "M021",
+     "name": "A Philip Randolph Square",
+     "stage3_ft": 1808,
+     "this_stage_ft": 3019,
+     "gain_ft": 1210
+    },
+    {
+     "park_id": "B536",
+     "name": "North 5th Street Pier and Park",
+     "stage3_ft": 2328,
+     "this_stage_ft": 3165,
+     "gain_ft": 837
+    },
+    {
+     "park_id": "M376",
+     "name": "West Harlem Piers",
+     "stage3_ft": 2332,
+     "this_stage_ft": 3130,
+     "gain_ft": 798
+    },
+    {
+     "park_id": "M093",
+     "name": "Father Duffy Square",
+     "stage3_ft": -3,
+     "this_stage_ft": 723,
+     "gain_ft": 726
+    }
+   ],
+   "parks_pulsing_on_landing": 24
+  }
+ }
+}
